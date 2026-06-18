@@ -1,0 +1,15 @@
+1.Create a list containing the names of 5 different fruits and assign it to a variable.
+2.Use indexing to access and print the third item in the list.
+
+3.Append a new fruit to the end of the list and then print the entire updated list.
+# Create a list containing 5 fruits
+fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes"]
+
+# Access and print the third item (index 2)
+print("Third fruit:", fruits[2])
+
+# Append a new fruit to the end of the list
+fruits.append("Pineapple")
+
+# Print the updated list
+print("Updated fruit list:", fruits)
